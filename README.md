@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there 👋 I'm Sarmilan
 
-<!--
-**sarmilan2413/sarmilan2413** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building web and mobile applications using **Java, Kotlin, and the MERN stack**.  
+I focus on clean code, practical solutions, and continuous learning.
 
-Here are some ideas to get you started:
+### 💻 Skills
+- Java | Kotlin | JavaScript  
+- MERN Stack (MongoDB, Express, React, Node.js)  
+- HTML, CSS, PHP  
+- MySQL | JDBC  
+- Android Studio | Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 What I Do
+- Create full-stack web apps  
+- Develop Android applications  
+- Build projects that solve real problems
+
+### 🔗 Connect with Me
+LinkedIn: https://www.linkedin.com/in/sanjeevan-sarmilan-b1b797364  
+GitHub: https://github.com/sarmilan2413
+
