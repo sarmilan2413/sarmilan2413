@@ -1,16 +1,17 @@
 <h1 align="center">
-  Hi there, I'm Sanjeevan Sarmilan 
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+  Hi there, I'm Sanjeevan Sarmilan
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px"/>
 </h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=BSc+IT+Undergraduate+%40+SLIIT;Full-Stack+Web+Developer;Android+Mobile+Developer;Open+to+IT+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=520&height=45&lines=BSc+IT+Undergraduate+%40+SLIIT+%F0%9F%8E%93;Full-Stack+Web+Developer+%F0%9F%8C%90;Android+Mobile+Developer+%F0%9F%93%B1;Open+to+IT+Internships+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sarmilan2413&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
+  &nbsp;
   <img src="https://img.shields.io/github/followers/sarmilan2413?label=Followers&style=social" alt="GitHub Followers" />
 </p>
 
@@ -76,7 +77,7 @@ const sarmilan = {
 ![React](https://img.shields.io/badge/-React.js-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express.js-000?style=flat&logo=express)
+![Express](https://img.shields.io/badge/-Express.js-000?style=flat&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ---
@@ -111,16 +112,17 @@ const sarmilan = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sarmilan2413&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarmilan2413&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sarmilan2413&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  &nbsp;&nbsp;
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarmilan2413&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarmilan2413&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=sarmilan2413&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarmilan2413&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarmilan2413&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---
@@ -128,7 +130,7 @@ const sarmilan = {
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sarmilan2413&theme=tokyonight&no-frame=true&margin-w=4&column=4" />
+  <img src="https://github-profile-trophy.vercel.app/?username=sarmilan2413&theme=tokyonight&no-frame=true&margin-w=8&column=4" />
 </p>
 
 ---
@@ -139,9 +141,11 @@ const sarmilan = {
   <a href="mailto:sanjeevansarmilan@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/sanjeevan-sarmilan" target="_blank">
+  &nbsp;
+  <a href="https://www.linkedin.com/in/sanjeevan-sarmilan-b1b797364" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  &nbsp;
   <a href="https://github.com/sarmilan2413" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -150,7 +154,7 @@ const sarmilan = {
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks+for+visiting!&fontSize=16&fontColor=fff&animation=twinkling"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:4776e6,100:8e54e9&height=130&section=footer&text=Thanks%20for%20Visiting!&fontSize=30&fontColor=FFFFFF&fontAlignY=65&animation=twinkling" />
 </p>
 
 <p align="center">
